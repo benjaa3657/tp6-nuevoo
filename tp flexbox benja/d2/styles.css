@@ -1,0 +1,13 @@
+div{
+    display:flex;
+    flex-direction: column
+    
+ }
+ .caja-chica  {height: 65px; }
+.caja-grande { height: 180px; }
+.caja-mediana{ height: 110px; }
+
+div{
+    display: flex;
+    align-items: center
+}
